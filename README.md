@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Section 02 — E-Commerce Checkout & Payment System
 
 A production-ready full-stack e-commerce platform featuring:
@@ -246,3 +247,7 @@ npm run build
 - Set `NODE_ENV=production` to suppress stack traces in API error responses
 - Set `CORS_ORIGINS` to your frontend production domain
 - Set `VITE_API_BASE_URL` to your backend production URL before building the frontend
+=======
+# E-Commerce-Platform
+Production-ready E-Commerce Checkout &amp; Payment System featuring atomic MongoDB stock reservations, mock payment flows (success/failure/timeout), idempotency protection, and post-purchase order history &amp; refunds
+>>>>>>> 7df70ac9e620fa6d1c3e4a77eed61fc89c8e7ca7
