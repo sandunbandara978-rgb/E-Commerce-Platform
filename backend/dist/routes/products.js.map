@@ -1,0 +1,1 @@
+{"version":3,"file":"products.js","sourceRoot":"","sources":["../../src/routes/products.ts"],"names":[],"mappings":";;AAAA,qCAAiC;AACjC,wEAI0C;AAE1C,MAAM,MAAM,GAAG,IAAA,gBAAM,GAAE,CAAC;AAExB,MAAM,CAAC,GAAG,CAAC,GAAG,EAAE,+BAAW,CAAC,CAAC;AAC7B,MAAM,CAAC,GAAG,CAAC,aAAa,EAAE,iCAAa,CAAC,CAAC;AACzC,MAAM,CAAC,GAAG,CAAC,MAAM,EAAE,kCAAc,CAAC,CAAC;AAEnC,kBAAe,MAAM,CAAC"}
